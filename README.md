@@ -17,3 +17,7 @@ Group Order Split helps students organize shared online orders, check order requ
 3. Ask a teammate to review, approve, and merge the pull request.
 
 ## Team
+- Fatima Alasiri — Product Owner
+- Shahd Alsaffar — Software Developer
+- Fatimah Al-Saleh — QA Tester
+- Lamar Alharbi — QA Engineer
